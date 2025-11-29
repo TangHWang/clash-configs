@@ -1,0 +1,9 @@
+proxies:
+  - name: "My_4"
+    type: http
+    server: 45.77.248.54
+    port: 12346
+    username: Vo8Yv14LUx
+    password: UQroyLrm8K
+    tls: true   
+    udp: true   
