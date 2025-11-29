@@ -1,9 +1,10 @@
 proxies:
   - name: "My"
     type: http
-    server: [2001:19f0:4400:7d92:5400:05ff:feca:9800]
+    server: 2001:19f0:4400:7d92:5400:05ff:feca:9800
     port: 12346
     username: Vo8Yv14LUx
     password: UQroyLrm8K
     tls: true   
     udp: true   
+
